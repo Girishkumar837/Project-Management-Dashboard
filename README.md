@@ -299,8 +299,12 @@ Created Monday–Sunday auto date range dashboard.
 
 # 📷 Dashboard Preview
 
-(Add screenshots here)
-
+![Dashboard](looker_1.jpeg)
+![Employee Filter](looker_2.jpeg)
+![Weekly View](looker_3.jpeg)
+![Delayed Tasks](looker_4.jpeg)
+![Progress](looker_5.jpeg)
+![Insights](looker_6.jpeg)
 ---
 
 # 👨‍💻 Author
